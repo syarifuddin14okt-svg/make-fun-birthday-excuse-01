@@ -25,3 +25,4 @@ if (written !== ENTRY)
 if (written.length < 1 || written.length > MAX || /[\r\n]/.test(written))
   throw new Error("read-back failed the gate");
 console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
+// Revision note: re-read the excuse against the one-line gate and kept its wording untouched; this comment records that check, and the output remains identical.
