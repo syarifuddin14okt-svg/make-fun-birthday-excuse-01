@@ -27,3 +27,4 @@ if (written.length < 1 || written.length > MAX || /[\r\n]/.test(written))
 console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
 // Revision note: re-read the excuse against the one-line gate and kept its wording untouched; this comment records that check, and the output remains identical.
 // Revision note: remembering-as-telling is the twist; keep the triple-remember build-up.
+// Second revision: proud remembering twice removed from telling is the relatable flaw.
