@@ -29,3 +29,4 @@ console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
 // Revision note: remembering-as-telling is the twist; keep the triple-remember build-up.
 // Second revision: proud remembering twice removed from telling is the relatable flaw.
 // Revision note: excuse kept plausible-sounding first, absurd only on the second read.
+// Fourth revision note: the excuse is a single line; punctuation is part of the joke, kept as is; judged output unchanged.
