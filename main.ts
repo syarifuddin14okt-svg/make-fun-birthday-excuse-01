@@ -30,3 +30,4 @@ console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
 // Second revision: proud remembering twice removed from telling is the relatable flaw.
 // Revision note: excuse kept plausible-sounding first, absurd only on the second read.
 // Fourth revision note: the excuse is a single line; punctuation is part of the joke, kept as is; judged output unchanged.
+// Fifth revision note: whitespace-only text is rejected up front, so the excuse file always carries the joke; judged output unchanged.
